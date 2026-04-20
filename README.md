@@ -19,3 +19,7 @@ QuickQR is a clean and responsive web app that converts text and links into down
 2. Open index.html
 3. Use Live Server (recommended)
 
+## Demo
+https://sarthakparajuli21.github.io/quickqr-generator/
+
+
