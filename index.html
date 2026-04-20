@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickQR Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-blobs">
+    <span class="blob blob1"></span>
+    <span class="blob blob2"></span>
+    <span class="blob blob3"></span>
+  </div>
+
+  <main class="container">
+    <section class="card">
+      <div class="header">
+        <h1>QuickQR Generator</h1>
+        <p>Turn any text or link into a QR code and download it as PNG.</p>
+      </div>
+
+      <div class="input-section">
+        <label for="qrInput">Enter text or link</label>
+        <input
+          type="text"
+          id="qrInput"
+          placeholder="Paste Instagram, website, YouTube, or any text..."
+        />
+
+        <div class="button-group">
+          <button id="generateBtn">Generate QR</button>
+          <button id="clearBtn" class="secondary-btn">Clear</button>
+        </div>
+
+        <p id="errorMessage" class="error-message"></p>
+      </div>
+
+      <div class="output-section">
+        <div id="qrContainer" class="qr-box">
+          <p class="placeholder-text">Your QR code will appear here</p>
+        </div>
+
+        <button id="downloadBtn" class="download-btn" disabled>Download PNG</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
